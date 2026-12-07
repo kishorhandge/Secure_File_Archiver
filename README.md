@@ -10,7 +10,7 @@ Both **Command-Line** and **GUI (Java Swing)** versions are implemented.
 
 --- 
  
-## Features
+## Features 
 
 * Pack multiple `.txt` files into a single file
 * Unpack files back to their original form
