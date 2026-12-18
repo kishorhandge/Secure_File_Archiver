@@ -7,7 +7,7 @@ This project is a **File Packer and Unpacker system developed in Java** that com
 The system stores **file metadata (name and size)** and uses **XOR encryption** to provide basic data security during packing and unpacking.
 
 Both **Command-Line** and **GUI (Java Swing)** versions are implemented.
-
+ 
 --- 
  
 ## Features 
